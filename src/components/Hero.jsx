@@ -35,7 +35,7 @@ export default function Hero() {
                 <div className="photo-inner">
                   <img
                     src="/img/face.jpg"
-                    alt="Sardor Umarov"
+                    alt="Faxriddin Muhammadaliyev"
                     style={{
                       width: "100%",
                       height: "100%",
