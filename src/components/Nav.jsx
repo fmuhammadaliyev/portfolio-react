@@ -13,7 +13,7 @@ export default function Nav() {
             <a href="#skills">KO'NIKMALAR</a>
           </li>
           <li>
-            <a href="#projects">LOYIHALAR</a>
+            <a href="https://port-loyiha.vercel.app/">LOYIHALAR</a>
           </li>
           <li>
             <a href="#contact">ALOQA</a>

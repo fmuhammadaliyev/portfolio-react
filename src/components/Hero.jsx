@@ -20,11 +20,18 @@ export default function Hero() {
               chizmadagidek puxta va o'ylangan holda quraman.
             </p>
             <div className="hero-actions">
-              <a className="btn" href="#projects">
+              <a className="btn" href="https://port-loyiha.vercel.app/">
                 Loyihalarni ko'rish →
               </a>
               <a className="btn ghost" href="#contact">
                 Bog'lanish
+              </a>
+              <a
+                className="btn ghost"
+                href="/Fahriddin_Muhammadaliyev_Frontend_Rezume.pdf"
+                target="blank"
+              >
+                Rezyume
               </a>
             </div>
           </div>
