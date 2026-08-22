@@ -33,6 +33,12 @@ export default function Hero() {
               >
                 Rezyume
               </a>
+              <a
+                className="btn ghost"
+                href="https://www.youtube.com/@fahriddin_web"
+              >
+                YouTube kanalim
+              </a>
             </div>
           </div>
 
