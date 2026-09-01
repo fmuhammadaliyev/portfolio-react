@@ -1,4 +1,4 @@
-# Sardor Umarov — Portfolio (React + Vite)
+# Faxriddin Muhammadaliyev — Portfolio (React + Vite)
 
 ## Ishga tushirish
 
